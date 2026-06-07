@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <rect width="1080" height="1350" fill="#f7f3ea"/>
+  <text x="84" y="132" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#111111">GYM OWNER WATCH</text>
+  <rect x="84" y="162" width="912" height="4" fill="#111111"/>
+  <text x="84" y="302" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="900" fill="#111111">Youth program</text>
+  <text x="84" y="388" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="900" fill="#111111">คือจุดสว่าง</text>
+  <circle cx="120" cy="548" r="18" fill="#e23d28"/>
+  <text x="166" y="562" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#111111">Recurring revenue</text>
+  <text x="166" y="616" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#333333">families come back every week</text>
+  <circle cx="120" cy="740" r="18" fill="#e23d28"/>
+  <text x="166" y="754" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#111111">Retention engine</text>
+  <text x="166" y="808" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#333333">kids, parents, teams, and community</text>
+  <circle cx="120" cy="932" r="18" fill="#e23d28"/>
+  <text x="166" y="946" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#111111">Brand moat</text>
+  <text x="166" y="1000" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#333333">programming is harder to copy than pricing</text>
+  <rect x="84" y="1148" width="912" height="92" rx="12" fill="#111111"/>
+  <text x="124" y="1206" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="800" fill="#f7f3ea">Bright spot: youth program sign-ups</text>
+</svg>
